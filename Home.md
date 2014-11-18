@@ -1,7 +1,7 @@
 Welcome to the android-weekly wiki!
 
 [#128](http://androidweekly.net/issues/issue-128)
-- Battery Optimization for Android Apps - @bbangzum
-- Material – Part 3 - @kmshack
-- Building an Android Google Cast Sender App - @daclouds
-- Custom Layouts at Droidcon London 2014 - @nolleh
+- [ Battery Optimization for Android Apps](http://www.slideshare.net/MuratAydn3/battery-optimization-for-android-apps-devoxx14) - @bbangzum
+- [Material – Part 3](https://blog.stylingandroid.com/material-part-3/) - @kmshack
+- [ Building an Android Google Cast Sender App](http://ptrprograms.blogspot.com/2014/11/building-android-google-cast-sender-app.html) - @daclouds
+- [ Custom Layouts at Droidcon London 2014](https://plus.google.com/+LucasRocha/posts/fX6Xi8K9wgZ) - @nolleh
