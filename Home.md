@@ -2,8 +2,9 @@ Welcome to the android-weekly wiki!
 
 ### [#128](http://androidweekly.net/issues/issue-128)
 
-    일시: 2014. 11. 24 (Mon.) 19:00 ~ 
-    장소: 네오위즈 판교 사옥 지하 1층
+- 일시: 2014. 11. 24 (Mon.) 19:00 ~ 
+- 장소: 네오위즈 판교 사옥 지하 1층 [[지도](http://place.map.daum.net/20436125)]
+
 
 ##### 주제: 
 - [ Battery Optimization for Android Apps](http://www.slideshare.net/MuratAydn3/battery-optimization-for-android-apps-devoxx14) - @bbangzum
