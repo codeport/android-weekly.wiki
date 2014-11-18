@@ -1,6 +1,12 @@
 Welcome to the android-weekly wiki!
 
 [#128](http://androidweekly.net/issues/issue-128)
+
+### 일시: 2014. 11. 24 (Mon.) 19:00 ~ 
+
+### 장소: 네오위즈 판교 사옥 지하 1층
+
+### 주제: 
 - [ Battery Optimization for Android Apps](http://www.slideshare.net/MuratAydn3/battery-optimization-for-android-apps-devoxx14) - @bbangzum
 - [Material – Part 3](https://blog.stylingandroid.com/material-part-3/) - @kmshack
 - [ Building an Android Google Cast Sender App](http://ptrprograms.blogspot.com/2014/11/building-android-google-cast-sender-app.html) - @daclouds
