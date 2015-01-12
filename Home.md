@@ -1,5 +1,6 @@
 매 주 [Android Weekly](http://androidweekly.net/)를 읽고 주제 하나씩 정해서 서로에게 공유하는 모임 입니다.
 
+### [#135](https://github.com/codeport/android-weekly/wiki/135) (2015.01.19)
 ### [#134](https://github.com/codeport/android-weekly/wiki/134) (2015.01.12)
 ### [#133](https://github.com/codeport/android-weekly/wiki/132) (2015.01.05 x)
 ### [#132](https://github.com/codeport/android-weekly/wiki/132) (x)
