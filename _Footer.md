@@ -4,5 +4,5 @@
 
 ### Blog
 
-- [KMSHACK - 꿈꾸는 개발자의 로그](www.kmshack.kr)
+- [KMSHACK - 꿈꾸는 개발자의 로그](http://www.kmshack.kr)
 - [알아가는 재미](http://blog.naver.com/ktw5724)
