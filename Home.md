@@ -4,6 +4,7 @@
 
 ### February
 
+- [#139](https://github.com/codeport/android-weekly/wiki/139) (2015.02.16)
 - [#138](https://github.com/codeport/android-weekly/wiki/138) (2015.02.09)
 - [#137](https://github.com/codeport/android-weekly/wiki/137) (2015.02.02)
 
