@@ -8,6 +8,7 @@
 - [알아가는 재미](http://blog.naver.com/ktw5724)
 - [오리대마왕님텀블러](http://kingorihouse.tumblr.com)
   - [Android Weekly 133~138 리뷰](http://kingorihouse.tumblr.com/post/110421257884/android-weekly-133-138)
+  - [Android Weekly #132, #131 리뷰](http://kingorihouse.tumblr.com/post/105243801139/android-weekly-132-131)
 
 ### Event (you may like)
 
