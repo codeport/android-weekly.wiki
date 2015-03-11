@@ -6,8 +6,8 @@
 
 - [#143](https://github.com/codeport/android-weekly/wiki/143) (2015.03.16)
 - [#142](https://github.com/codeport/android-weekly/wiki/142) (2015.03.09) canceled
-- [#141]() canceled
-- [#140](https://github.com/codeport/android-weekly/wiki/140) (2015.03.02)
+- [#141](https://github.com/codeport/android-weekly/wiki/141) (2015.03.02)
+- [#140](https://github.com/codeport/android-weekly/wiki/140) (2015.02.23) canceled
 
 ### February
 
