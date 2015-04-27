@@ -2,6 +2,10 @@
 
 # 2015
 
+### April
+
+- [#150](https://github.com/codeport/android-weekly/wiki/150) (2015.05.04)
+
 ### March
 
 - [#145](https://github.com/codeport/android-weekly/wiki/145) (2015.03.30)
